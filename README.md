@@ -1,16 +1,16 @@
-## Hi there 👋
+# Troy Goetz
 
-<!--
-**Toyman123/Toyman123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Science @ Cornell (AI minor), '29. I build tools with AI —
+mostly things that use a model to handle language and real code to handle
+anything that has to be correct.
 
-Here are some ideas to get you started:
+Recently:
+- **divorce-packet-agent** — fills out New York uncontested divorce packets.
+  Writes answers onto the official PDFs at exact coordinates and runs the child
+  support math in code, so the numbers aren't coming from a model.
+- **optimal-lifts** — workout logger with natural-language querying over your
+  training history.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python and Java. Looking for applied AI / SWE internships.
+
+troygoetz10@gmail.com · https://www.linkedin.com/in/troy-goetz/
